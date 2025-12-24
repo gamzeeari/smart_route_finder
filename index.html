@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Route Navigator - Muğla</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="control-panel">
+    <h2 id="project-title">🚀 Muğla SmartNav</h2>
+    <p class="subtitle">AI-Powered Pathfinding System</p>
+    
+    <button id="clear-btn">Reset Navigator</button>
+    
+    <div class="stepper-container">
+        <div class="step-item">
+            <span class="step-icon">📍</span>
+            <p><strong>Step 1:</strong> Select Starting Node</p>
+        </div>
+        <div class="step-item">
+            <span class="step-icon">🛤️</span>
+            <p><strong>Step 2:</strong> Add Transit Waypoints</p>
+        </div>
+        <div class="step-item">
+            <span class="step-icon">🏁</span>
+            <p><strong>Step 3:</strong> Mark Final Destination</p>
+        </div>
+    </div>
+
+    <div id="stats-box">
+        <div class="stat-item">
+            <p>Path Length</p>
+            <span id="distance">0.00 km</span>
+        </div>
+        <div class="stat-item">
+            <p>Est. Duration</p>
+            <span id="time">1 min</span>
+        </div>
+    </div>
+
+    <div id="directions-container">
+        <h3>🧭 Navigation Log</h3>
+        <ol id="steps-list">
+            </ol>
+    </div>
+</div>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
